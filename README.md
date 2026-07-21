@@ -1,11 +1,15 @@
 # CUMCM TeamScope
 
+[![快捷下载 CUMCM-Team-Assessment.html](https://img.shields.io/badge/快捷下载-CUMCM--Team--Assessment.html-4338ca?style=for-the-badge&logo=html5&logoColor=white)](https://github.com/Odyphus/CUMCM-Team-Assessment/raw/refs/heads/main/CUMCM-Team-Assessment.html)
+
+点击上方快捷下载按钮，然后在浏览器中打开 `CUMCM-Team-Assessment.html` 文件即可使用。
+
 [![License: MIT](https://img.shields.io/badge/license-MIT-4338ca.svg)](LICENSE)
 ![Runtime: HTML CSS JavaScript](https://img.shields.io/badge/runtime-HTML%20%2F%20CSS%20%2F%20JavaScript-047857.svg)
 
 CUMCM TeamScope 是一个面向数学建模竞赛团队的能力梳理工具。它把能力描述拆成 42 个可观察项目，队员分别填写后，可以在同一浏览器里比较训练画像、角色意愿和能力缺口。
 
-项目只有一个 `index.html`，没有构建步骤，也不需要服务器。
+项目只有一个 `CUMCM-Team-Assessment.html`，没有构建步骤，也不需要服务器。
 
 ![CUMCM TeamScope 首页](docs/screenshot.png)
 
@@ -33,18 +37,18 @@ CUMCM TeamScope 是一个面向数学建模竞赛团队的能力梳理工具。�
 
 ### 本地打开
 
-1. 下载或克隆仓库；
-2. 双击 `index.html`；
+1. 点击 README 顶部的快捷下载按钮，或下载、克隆整个仓库；
+2. 在浏览器中打开 `CUMCM-Team-Assessment.html`；
 3. 直接填写。进度会保存在当前浏览器的 `localStorage` 中。
 
 页面不需要安装依赖。若浏览器限制 `file://` 页面的本地存储，可以改用任意静态文件服务器，或发布到 GitHub Pages。
 
 ### GitHub Pages
 
-在仓库中打开 **Settings → Pages**，选择 **Deploy from a branch**，再选择 `main` 和 `/ (root)`。发布后的地址通常是：
+在仓库中打开 **Settings → Pages**，选择 **Deploy from a branch**，再选择 `main` 和 `/ (root)`。由于项目入口使用自定义文件名，发布后请使用包含完整文件名的地址：
 
 ~~~text
-https://<用户名>.github.io/<仓库名>/
+https://<用户名>.github.io/<仓库名>/CUMCM-Team-Assessment.html
 ~~~
 
 ## 建议用法
@@ -113,7 +117,7 @@ https://<用户名>.github.io/<仓库名>/
 
 JSON 文件由使用者自行保管。公共设备上建议使用昵称，并在离开前清空数据。
 
-README 顶部的状态徽章由 shields.io 提供，浏览仓库页面时会请求该服务；这与 `index.html` 的运行无关。部署到 GitHub Pages 后，托管平台仍可能记录常规访问日志。
+README 顶部的下载与状态徽章由 shields.io 提供，浏览仓库页面时会请求该服务；这与 `CUMCM-Team-Assessment.html` 的运行无关。部署到 GitHub Pages 后，托管平台仍可能记录常规访问日志。
 
 ## 浏览器与验证
 
@@ -137,7 +141,7 @@ CUMCM-Team-Assessment/
 ├── LICENSE
 ├── README.md
 ├── SECURITY.md
-├── index.html
+├── CUMCM-Team-Assessment.html
 └── docs/
     ├── assessment-preview.png
     ├── report-preview.png
@@ -147,7 +151,7 @@ CUMCM-Team-Assessment/
 
 ## 调整能力项
 
-打开 `index.html`，搜索 `const APP_DATA =`。每个项目包含 `id`、`title`、`weight`、`tags`、`summary` 和 6 条 `levels`。
+打开 `CUMCM-Team-Assessment.html`，搜索 `const APP_DATA =`。每个项目包含 `id`、`title`、`weight`、`tags`、`summary` 和 6 条 `levels`。
 
 修改时请检查：
 

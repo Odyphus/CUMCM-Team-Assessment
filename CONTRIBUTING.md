@@ -1,6 +1,6 @@
 # 参与贡献
 
-CUMCM TeamScope 是单文件项目。大多数修改只涉及 `index.html` 或文档，不需要安装依赖。
+CUMCM TeamScope 是单文件项目。大多数修改只涉及 `CUMCM-Team-Assessment.html` 或文档，不需要安装依赖。
 
 ## 提交 Issue 前
 
@@ -13,7 +13,7 @@ CUMCM TeamScope 是单文件项目。大多数修改只涉及 `index.html` 或�
 
 ## 本地检查
 
-修改后直接打开 `index.html`，至少检查：
+修改后直接打开 `CUMCM-Team-Assessment.html`，至少检查：
 
 1. 桌面和 390 px 左右的移动视口；
 2. 浅色、深色、键盘焦点和四个主标签页；
