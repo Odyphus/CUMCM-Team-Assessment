@@ -1,4 +1,4 @@
-# CUMCM TeamScope
+# CUMCM-Team-Assessment
 
 [![快捷下载 CUMCM-Team-Assessment.html](https://img.shields.io/badge/快捷下载-CUMCM--Team--Assessment.html-4338ca?style=for-the-badge&logo=html5&logoColor=white)](https://github.com/Odyphus/CUMCM-Team-Assessment/releases/latest/download/CUMCM-Team-Assessment.html)
 
@@ -7,11 +7,11 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-4338ca.svg)](LICENSE)
 ![Runtime: HTML CSS JavaScript](https://img.shields.io/badge/runtime-HTML%20%2F%20CSS%20%2F%20JavaScript-047857.svg)
 
-CUMCM TeamScope 是一个面向数学建模竞赛团队的能力梳理工具。它把能力描述拆成 42 个可观察项目，队员分别填写后，可以在同一浏览器里比较训练画像、角色意愿和能力缺口。
+CUMCM-Team-Assessment 是一个面向数学建模竞赛团队的能力梳理工具。它把能力描述拆成 42 个可观察项目，队员分别填写后，可以在同一浏览器里比较训练画像、角色意愿和能力缺口。
 
 项目只有一个 `CUMCM-Team-Assessment.html`，没有构建步骤，也不需要服务器。
 
-![CUMCM TeamScope 首页](docs/screenshot.png)
+![CUMCM-Team-Assessment 首页](docs/screenshot.png)
 
 ## 功能
 

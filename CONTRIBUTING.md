@@ -1,6 +1,6 @@
 # 参与贡献
 
-CUMCM TeamScope 是单文件项目。大多数修改只涉及 `CUMCM-Team-Assessment.html` 或文档，不需要安装依赖。
+CUMCM-Team-Assessment 是单文件项目。大多数修改只涉及 `CUMCM-Team-Assessment.html` 或文档，不需要安装依赖。
 
 ## 提交 Issue 前
 
