@@ -1,6 +1,6 @@
 # CUMCM TeamScope
 
-[![快捷下载 CUMCM-Team-Assessment.html](https://img.shields.io/badge/快捷下载-CUMCM--Team--Assessment.html-4338ca?style=for-the-badge&logo=html5&logoColor=white)](https://github.com/Odyphus/CUMCM-Team-Assessment/raw/refs/heads/main/CUMCM-Team-Assessment.html)
+[![快捷下载 CUMCM-Team-Assessment.html](https://img.shields.io/badge/快捷下载-CUMCM--Team--Assessment.html-4338ca?style=for-the-badge&logo=html5&logoColor=white)](https://github.com/Odyphus/CUMCM-Team-Assessment/releases/latest/download/CUMCM-Team-Assessment.html)
 
 点击上方快捷下载按钮，然后在浏览器中打开 `CUMCM-Team-Assessment.html` 文件即可使用。
 
