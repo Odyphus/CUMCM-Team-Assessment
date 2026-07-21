@@ -1,0 +1,24 @@
+# Operating systems
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Temporary files and logs
+*.tmp
+*.temp
+*.log
+*.bak
+
+# Local release archives
+*.zip
+
+# Python utilities
+__pycache__/
+*.py[cod]
+
