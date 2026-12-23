@@ -25,6 +25,20 @@ CUMCM-Team-Assessment 是单文件项目。大多数修改只涉及 `CUMCM-Team-
 
 如果调整 `APP_DATA`，还要确认总项目数、ID 唯一性、每章权重和 0—5 级描述。
 
+### 自动回归
+
+使用者只需打开 HTML。下面的 Python 与 Playwright 只用于开发测试。可在独立的 Python 3.10+ 环境运行。
+
+~~~sh
+python -m pip install playwright
+python -m playwright install chromium
+python -m unittest discover -s tests -v
+~~~
+
+已经安装 Edge 或 Chrome 时，可以跳过下载 Chromium，在运行测试前设置环境变量 `TEAM_BROWSER` 为 `msedge` 或 `chrome`。例如在 PowerShell 使用 `$env:TEAM_BROWSER="msedge"`。设置 `TEAM_HTML` 为解压后 HTML 的路径，可以对实际下载包执行同一组检查。
+
+测试从文件入口打开应用，每个用例使用独立的离线环境和虚构数据。检查旧版 JSON 往返、清空后刷新、跨标签页冲突、损坏存档的保留、未评项与零分、分工意愿、固定人选、导出的数字与屏幕显示。移动视口和打印样式检查之外，还需实际导出 PDF，检查分页、文字和图表。
+
 ## Pull Request
 
 一个 Pull Request 只处理一个主题。说明中写清：
