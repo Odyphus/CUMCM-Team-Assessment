@@ -11,7 +11,11 @@
 
 下载后用浏览器打开 `CUMCM-Team-Assessment.html`。不用注册或安装，断网也能用。想先看效果，点 **团队汇总 → 用示例队伍体验**，虚构队员不会写进你的名单。
 
-![虚构队伍的测评对比、题型讨论和训练缺口](docs/team-preview.png)
+## 36 秒看三个人怎么分工
+
+https://github.com/user-attachments/assets/0ab2268f-fac3-435a-a64d-55d09b8f8059
+
+[下载横版 MP4](https://github.com/Odyphus/CUMCM-Team-Assessment/releases/download/v2.1.0/CUMCM-Team-Assessment-Film.mp4) · [下载竖版 MP4](https://github.com/Odyphus/CUMCM-Team-Assessment/releases/download/v2.1.0/CUMCM-Team-Assessment-Vertical.mp4) · [查看示例队伍全图](docs/team-preview.png)
 
 ## 先看一次试排
 
